@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kaleem Ahmed Azad — President, Pakistan Boxing Council</title>
-  <meta name="description" content="Kaleem Ahmed Azad, President of the Pakistan Boxing Council. Boxing administrator, judge and inspector.">
+  <title>Kaleem Ahmed Azad — Operations Manager &amp; Sports Administrator</title>
+  <meta name="description" content="Kaleem Ahmed Azad: 22 years in operations and finance management, 26 years in sports management. Vice President, Professional Boxing Career.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,17 +14,20 @@
   <div class="flag-stripe" aria-hidden="true"></div>
 
   <header class="nav">
-    <a class="logo" href="#top">KAA</a>
+    <a class="logo" href="index.html">KAA</a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
     <nav>
-      <a href="#about">About</a>
-      <a href="#career">Career</a>
-      <a href="#officiating">Officiating</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="active">Home</a>
+      <a href="professional.html">Professional</a>
+      <a href="sports.html">Sports</a>
+      <a href="education.html">Education</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
+  <main>
+
 
     <!-- HERO -->
     <section class="hero">
@@ -34,15 +37,26 @@
         <polygon fill="currentColor" points="150,40 156,58 175,58 160,69 166,87 150,76 134,87 140,69 125,58 144,58" transform="rotate(20 150 63)"/>
       </svg>
       <div class="hero-text">
-        <p class="eyebrow">President · Pakistan Boxing Council</p>
+        <p class="eyebrow">Operations Manager · Sports Administrator</p>
         <h1>Kaleem<br>Ahmed Azad</h1>
         <p class="lede">
-          Boxing administrator, ring official and inspector, working to build
-          professional boxing in Pakistan since 2017.
+          22 years managing operations, finance and projects, and 26 years in sports
+          management, from professional boxing to wushu and taekwondo.
         </p>
         <div class="buttons">
-          <a class="btn" href="#career">My career</a>
-          <a class="btn ghost" href="#contact">Get in touch</a>
+          <a class="btn" href="professional.html">Professional work</a>
+          <a class="btn ghost" href="sports.html">Sports work</a>
+        </div>
+        <div class="socials hero-socials">
+          <a class="social" href="https://www.facebook.com/kaleem.a.azad" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg>
+          </a>
+          <a class="social" href="https://www.instagram.com/kaleemahmedazad/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1c-1.6.1-3 .4-4.2 1.6S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.2-8zm-2.1 10.2a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 5c1.3-.5 4.3-.4 5.7-.4s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7z"/></svg>
+          </a>
+          <a class="social" href="https://www.linkedin.com/in/kaleem-ahmed-azad/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>
+          </a>
         </div>
       </div>
       <figure class="photo portrait">
@@ -53,125 +67,57 @@
 
     <!-- STATS -->
     <section class="stats">
-      <div><strong>2017</strong><span>Joined the Council</span></div>
-      <div><strong>4</strong><span>Council roles held</span></div>
-      <div><strong>2018–24</strong><span>Judge &amp; inspector</span></div>
-      <div><strong>2026</strong><span>Elected President</span></div>
+      <div><strong>22</strong><span>Years in operations</span></div>
+      <div><strong>26</strong><span>Years in sports management</span></div>
+      <div><strong>63</strong><span>Boxing events supervised</span></div>
+      <div><strong>600+</strong><span>Financial clients managed</span></div>
     </section>
+
+    
 
     <!-- ABOUT -->
     <section id="about" class="section">
       <h2>About</h2>
       <div class="about">
         <p>
-          I'm the President of the Pakistan Boxing Council. I started with the Council
-          in 2017 as Chairman of the Ring Official Committee, and went on to serve as
-          General Secretary and Vice President before being elected President in 2026.
+          I'm an operations and administrative manager with more than two decades of
+          experience across finance, healthcare administration, media projects and retail.
+          I've built and run branch offices, led teams, managed client relationships and
+          delivered projects for major national and international brands.
         </p>
         <p>
-          Alongside administration, I've worked inside the ring as a judge and
-          inspector at professional bouts. My goal is to give Pakistani boxers a
-          well-run, credible professional circuit.
+          Alongside my career, I've spent 26 years in sports management. As Vice President
+          of Professional Boxing Career, I've supervised 63 national and international
+          boxing events, including WBC, WBO and WBA title fights, and trained referees and
+          judges. I'm also a certified ring official and a black belt in wushu and taekwondo.
         </p>
       </div>
     </section>
 
-    <!-- CAREER -->
-    <section id="career" class="section">
-      <h2>Career</h2>
-      <ol class="timeline">
-        <li>
-          <span class="when">Jun 2026 – Present</span>
-          <div>
-            <h3>President</h3>
-            <p class="org">Pakistan Boxing Council</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Oct 2024 – Present</span>
-          <div>
-            <h3>Shift Supervisor</h3>
-            <p class="org">CVS Pharmacy · Silver Spring, Maryland, USA</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Jun 2024 – Jun 2026</span>
-          <div>
-            <h3>Vice President</h3>
-            <p class="org">Pakistan Boxing Council</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Apr 2022 – Jun 2024</span>
-          <div>
-            <h3>Secretary General</h3>
-            <p class="org">Professional Boxing Career (Pvt) Ltd · Islamabad</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Feb 2020 – Jun 2024</span>
-          <div>
-            <h3>General Secretary</h3>
-            <p class="org">Pakistan Boxing Council</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Nov 2017 – Feb 2020</span>
-          <div>
-            <h3>Chairman, Ring Official Committee</h3>
-            <p class="org">Pakistan Boxing Council · Islamabad</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- OFFICIATING -->
-    <section id="officiating" class="section">
-      <h2>Officiating</h2>
-      <p class="intro">My officiating record is listed on BoxRec, the official record-keeper for professional boxing.</p>
-      <div class="cards">
-        <a class="card" href="https://boxrec.com/en/judge/834409" target="_blank" rel="noopener">
-          <span class="label">Judge</span>
-          <strong>2018 – 2023</strong>
-          <span class="more">View on BoxRec →</span>
-        </a>
-        <a class="card" href="https://boxrec.com/en/inspector/834409" target="_blank" rel="noopener">
-          <span class="label">Inspector</span>
-          <strong>2018 – 2024</strong>
-          <span class="more">View on BoxRec →</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- GALLERY -->
-    <section id="gallery" class="section">
-      <h2>Gallery</h2>
-      <div class="gallery">
-        <figure class="photo"><img src="assets/photos/photo1.jpg" alt="" onerror="this.remove()"><figcaption>photo1.jpg</figcaption></figure>
-        <figure class="photo"><img src="assets/photos/photo2.jpg" alt="" onerror="this.remove()"><figcaption>photo2.jpg</figcaption></figure>
-        <figure class="photo"><img src="assets/photos/photo3.jpg" alt="" onerror="this.remove()"><figcaption>photo3.jpg</figcaption></figure>
-        <figure class="photo"><img src="assets/photos/photo4.jpg" alt="" onerror="this.remove()"><figcaption>photo4.jpg</figcaption></figure>
-        <figure class="photo"><img src="assets/photos/photo5.jpg" alt="" onerror="this.remove()"><figcaption>photo5.jpg</figcaption></figure>
-        <figure class="photo"><img src="assets/photos/photo6.jpg" alt="" onerror="this.remove()"><figcaption>photo6.jpg</figcaption></figure>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <h2>Contact</h2>
-      <p class="intro">For Council matters, events and media enquiries.</p>
-      <div class="buttons">
-        <!-- Replace the email placeholder -->
-        <a class="btn" href="mailto:you@example.com">Email</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/kaleem-ahmed-azad" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn ghost" href="https://www.instagram.com/kaleemahmedazad/" target="_blank" rel="noopener">Instagram</a>
-        <a class="btn ghost" href="http://www.pakistanboxingcouncil.com/" target="_blank" rel="noopener">Pakistan Boxing Council</a>
+    <section class="section">
+      <h2>Explore</h2>
+      <div class="explore">
+        <a class="explore-card" href="professional.html"><span class="label">01</span><strong>Professional work</strong><span class="more">Operations, finance and project management →</span></a>
+        <a class="explore-card" href="sports.html"><span class="label">02</span><strong>Sports work</strong><span class="more">Professional boxing, wushu and certifications →</span></a>
+        <a class="explore-card" href="education.html"><span class="label">03</span><strong>Education</strong><span class="more">Executive MBA and BBA (Finance) →</span></a>
+        <a class="explore-card" href="gallery.html"><span class="label">04</span><strong>Gallery</strong><span class="more">Photos from events and work →</span></a>
       </div>
     </section>
 
   </main>
 
   <footer>
+    <div class="socials footer-socials">
+          <a class="social" href="https://www.facebook.com/kaleem.a.azad" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg>
+          </a>
+          <a class="social" href="https://www.instagram.com/kaleemahmedazad/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1c-1.6.1-3 .4-4.2 1.6S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.2-8zm-2.1 10.2a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 5c1.3-.5 4.3-.4 5.7-.4s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7z"/></svg>
+          </a>
+          <a class="social" href="https://www.linkedin.com/in/kaleem-ahmed-azad/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>
+          </a>
+        </div>
     <p>© <span id="year"></span> Kaleem Ahmed Azad</p>
   </footer>
 

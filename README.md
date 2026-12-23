@@ -1,6 +1,6 @@
 # Kaleem Ahmed Azad — personal site
 
-Plain static site: `index.html` + `style.css`. No build step.
+Plain static site, no build step. Pages: `index.html` (home), `professional.html`, `sports.html`, `education.html`, `gallery.html`, `contact.html`, all sharing `style.css`. Upload all of them together.
 
 ## Add photos
 
@@ -13,7 +13,7 @@ Until a file exists, a dashed placeholder shows in its place. To use other names
 
 ## Edit before publishing
 
-- Email address in the Contact section (`you@example.com`)
+- Email and social links are set in the Contact section
 - Have Kaleem check the dates and wording, especially the About text
 
 ## Deploy on GitHub Pages
